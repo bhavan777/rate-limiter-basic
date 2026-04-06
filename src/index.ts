@@ -1,0 +1,1 @@
+import { allowRequest } from "./rateLimiter";\n\nconst userId = "user-1";\n\n// simulate burst traffic\nfor (let i = 0; i < 7; i++) {\n  const allowed = allowRequest(userId);\n  console.log(`Request ${i + 1}: ${allowed ? "ALLOWED" : "BLOCKED"}`);\n}

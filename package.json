@@ -1,0 +1,1 @@
+{\n  "name": "rate-limiter-eval",\n  "version": "1.0.0",\n  "type": "module",\n  "scripts": {\n    "start": "ts-node src/index.ts"\n  },\n  "dependencies": {},\n  "devDependencies": {\n    "ts-node": "^10.9.1",\n    "typescript": "^5.0.0",\n    "@types/node": "^20.0.0"\n  }\n}
